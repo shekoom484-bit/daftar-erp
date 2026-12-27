@@ -25,7 +25,7 @@ A live demo is not hosted: this is a Laravel application with a database, so it 
 | --- | --- |
 | ![Products](docs/screenshots/products.png) | ![Reports](docs/screenshots/reports.png) |
 
-الهاتف: ![Dashboard on a phone](docs/screenshots/dashboard-phone.png)
+الهاتف: <img src="docs/screenshots/dashboard-phone.png" alt="Dashboard on a phone" width="300">
 
 ## الوحدات
 

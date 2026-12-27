@@ -1,6 +1,6 @@
 # Daftar ERP — small business ERP in Laravel
 
-**English summary:** A small ERP for a wholesale distributor, built with Laravel and Blade. Customers, products, invoices with line items, a stock ledger that reacts to issued invoices, reports that reconcile the ledger, and role-based permissions. 14 feature tests, SQLite, no front-end build step.
+**English summary:** A small ERP for a wholesale distributor, built with Laravel and Blade. Customers, products, invoices with line items, a stock ledger that reacts to issued invoices, reports that reconcile the ledger, and role-based permissions. 22 tests (feature and unit), SQLite, no front-end build step.
 
 A live demo is not hosted: this is a Laravel application with a database, so it needs a PHP server. The screenshots below are of the app running locally with the seeded data, and the setup steps at the bottom take about two minutes.
 
@@ -101,7 +101,7 @@ php artisan serve
 php artisan test
 ```
 
-14 اختباراً، 57 تحققاً، كلها ناجحة. أهم ما تغطيه:
+٢٢ اختباراً، ٦٧ تحققاً، كلها ناجحة. أهم ما تغطيه:
 
 - إصدار فاتورة يخصم المخزون ويكتب حركة مرتبطة بالفاتورة.
 - فاتورة بكمية أكبر من المخزون **لا** تُصدر، ولا تُخصم أي كمية.
@@ -111,6 +111,7 @@ php artisan test
 - تسوية المخزون تتطلب سبباً، وتكتب حركة بالرصيد بعد التغيير.
 - كل صفحة رئيسية تُفتح، وتقرير المطابقة يقول «Reconciled» على البيانات التجريبية.
 - دفتر الحركات يساوي الرصيد المحفوظ بعد عدة فواتير.
+- اختبارات وحدة للفلوس: تحويل النص إلى قروش، والتنسيق للعرض، والرجوع من الصيغة إلى الرقم بدون فقدان.
 
 ## ما بُني بمساعدة الذكاء الاصطناعي، وما يجب أن تشرحه بنفسك
 

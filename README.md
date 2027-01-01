@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/daftar-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/daftar-erp/actions/workflows/ci.yml)
+
 # Daftar ERP — small business ERP in Laravel
 
 **English summary:** A small ERP for a wholesale distributor, built with Laravel and Blade. Customers, products, invoices with line items, a stock ledger that reacts to issued invoices, reports that reconcile the ledger, and role-based permissions. 22 tests (feature and unit), SQLite, no front-end build step.
